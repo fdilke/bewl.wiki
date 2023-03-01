@@ -1,6 +1,6 @@
-Home
+# Home
 
-Bewl Wiki
+## Bewl Wiki
 
 Welcome to the bewl wiki!
 
