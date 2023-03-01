@@ -1,4 +1,4 @@
-Notes on Green's relations and Green-Rees theory
+# Notes on Green's relations and Green-Rees theory
 
 Green defined a bunch of relations on any semigroup S which provide a basic structure theory.
 
